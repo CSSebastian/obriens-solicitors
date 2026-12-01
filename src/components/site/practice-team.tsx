@@ -31,7 +31,7 @@ export function PracticeTeam({
 
   return (
     <div className={className}>
-      <p className={cn("type-label", muted)}>Who you&rsquo;ll deal with</p>
+      <p className={cn("type-label", muted)}>Who you&rsquo;ll work with</p>
       <ul className="mt-4 flex flex-wrap gap-x-6 gap-y-5">
         {members.map((member) => (
           <li key={member.id}>
